@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
+  <title>Sign in · Server Dashboard</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <main class="login-wrap">
+    <form class="login-card" id="login-form" autocomplete="off">
+      <div class="login-logo">🔐</div>
+      <h1>Server Dashboard</h1>
+      <p class="sub">Sign in with your server credentials</p>
+
+      <div class="field">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" autocomplete="username" autofocus required />
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" autocomplete="current-password" required />
+      </div>
+
+      <button class="btn" type="submit" id="submit-btn">Sign in</button>
+      <div class="error-msg" id="error"></div>
+    </form>
+  </main>
+  <script src="/js/login.js"></script>
+</body>
+</html>

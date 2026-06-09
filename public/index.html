@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="color-scheme" content="dark light" />
+  <title>Server Dashboard</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="mark">🛰️</div>
+        <div>
+          <div class="title">Server Dashboard</div>
+          <div class="greeting" id="greeting">Welcome back</div>
+        </div>
+      </div>
+
+      <div class="spacer"></div>
+
+      <div class="search">
+        <span class="ico">🔍</span>
+        <input type="text" id="search" placeholder="Search services…" autocomplete="off" />
+      </div>
+
+      <div class="clock">
+        <div class="time" id="clock-time">--:--</div>
+        <div class="date" id="clock-date"></div>
+      </div>
+
+      <button class="icon-btn" id="theme-btn" title="Toggle theme">🌙</button>
+      <button class="icon-btn" id="logout-btn" title="Sign out">⏻</button>
+    </header>
+
+    <!-- Services -->
+    <section class="section">
+      <div class="section-head">
+        <h2>Services</h2>
+        <span class="count" id="svc-count">—</span>
+      </div>
+      <div class="grid" id="services"></div>
+      <div class="empty hidden" id="svc-empty">No services match your search.</div>
+    </section>
+
+    <!-- System metrics -->
+    <section class="section">
+      <div class="section-head">
+        <h2>System</h2>
+        <span class="count" id="sys-host">—</span>
+      </div>
+      <div class="stats" id="stats"></div>
+    </section>
+
+    <!-- Docker -->
+    <section class="section" id="docker-section">
+      <div class="section-head">
+        <h2>Docker</h2>
+        <span class="count" id="docker-count">—</span>
+      </div>
+      <div class="docker-list" id="docker"></div>
+    </section>
+  </div>
+
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

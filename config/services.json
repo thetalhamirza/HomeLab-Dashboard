@@ -1,0 +1,35 @@
+{
+  "$comment": "Add a service by appending an object here. 'port' is the only required field besides 'name'. 'path' is appended to the URL (e.g. '/dashboard'). 'icon' is an emoji or short label. 'check' controls the health probe path (default '/'). Set 'enabled' to false to hide without deleting.",
+  "services": [
+    {
+      "name": "Hermes Agent",
+      "port": 9119,
+      "path": "",
+      "icon": "🪽",
+      "description": "Hermes automation agent",
+      "category": "Automation",
+      "check": "/",
+      "enabled": true
+    },
+    {
+      "name": "Cockpit",
+      "port": 9090,
+      "path": "",
+      "icon": "🛰️",
+      "description": "Linux server administration UI",
+      "category": "System",
+      "check": "/",
+      "enabled": true
+    },
+    {
+      "name": "n8n",
+      "port": 5678,
+      "path": "",
+      "icon": "🔗",
+      "description": "Workflow automation (coming soon)",
+      "category": "Automation",
+      "check": "/",
+      "enabled": true
+    }
+  ]
+}

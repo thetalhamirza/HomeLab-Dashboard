@@ -1,0 +1,19 @@
+[Unit]
+Description=Server Dashboard
+After=network-online.target docker.service
+Wants=network-online.target
+
+[Service]
+Type=simple
+# Runs as root so PAM can validate Linux credentials and lm-sensors can be read.
+User=root
+WorkingDirectory=/opt/server-dashboard
+EnvironmentFile=/opt/server-dashboard/.env
+ExecStart=/usr/bin/node server/index.js
+Restart=always
+RestartSec=3
+# Light hardening (relaxed: root + PAM + docker socket are required).
+NoNewPrivileges=false
+
+[Install]
+WantedBy=multi-user.target
